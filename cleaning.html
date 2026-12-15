@@ -61,16 +61,18 @@ header{position:fixed;inset:0 0 auto 0;z-index:60;background:rgba(255,255,255,.9
 /* hero */
 .hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden}
 .hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.06)}
-.hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.44) 0%,rgba(255,255,255,.14) 36%,rgba(255,255,255,.55) 66%,rgba(255,255,255,.94) 88%,var(--bg) 100%)}
-.hero .inner{position:relative;z-index:2;padding:8.5rem 0 4.2rem;width:100%}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.28) 0%,rgba(255,255,255,.42) 42%,rgba(255,255,255,.78) 72%,var(--bg) 100%)}
+.hero .inner{position:relative;z-index:2;width:min(1060px,94%);margin:7.5rem auto 3rem;background:rgba(255,255,255,.97);border:1px solid var(--line);border-radius:22px;box-shadow:0 24px 60px rgba(74,56,10,.16);padding:2.6rem 2.4rem 2.3rem}
+.hero .eyebrow{letter-spacing:.15em;font-size:.74rem;line-height:1.65;color:var(--gold)}
 .hero h1{font-size:clamp(2.6rem,8.5vw,5.4rem);line-height:1.0;font-weight:800;max-width:12ch}
 .hero h1 .script{font-size:.62em;display:block;margin-top:.4rem}
-.hero p.lead{margin:1.2rem 0 1.8rem;max-width:56ch;font-size:clamp(1.02rem,2.4vw,1.25rem);color:#2c2f36;font-weight:500;line-height:1.55}
+.hero p.lead{margin:1.2rem 0 1.8rem;max-width:56ch;font-size:clamp(1.04rem,2.4vw,1.28rem);color:#22252b;font-weight:600;line-height:1.55}
+@media(max-width:760px){.hero .inner{margin:6.5rem auto 2.2rem;padding:1.8rem 1.25rem 1.6rem}}
 .hero .cta{display:flex;gap:.8rem;flex-wrap:wrap}
 .trustrow{display:flex;gap:.55rem;flex-wrap:wrap;margin-top:2rem}
-.chip{border:1px solid var(--line);background:rgba(255,255,255,.86);backdrop-filter:blur(6px);padding:.5rem .9rem;border-radius:999px;box-shadow:0 4px 14px rgba(74,56,10,.08);font-size:.8rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--cream)}
+.chip{border:1px solid var(--line);background:#ffffff;padding:.5rem .9rem;border-radius:999px;box-shadow:0 4px 14px rgba(74,56,10,.08);font-size:.8rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--cream)}
 .chip b{color:var(--gold);font-weight:800}
-.scrolldown{position:absolute;right:4%;bottom:110px;z-index:2;color:var(--cream2);font-size:.68rem;font-weight:700;letter-spacing:.28em;text-transform:uppercase;writing-mode:vertical-rl;animation:bob 2.4s ease-in-out infinite}
+.scrolldown{position:absolute;right:4%;bottom:110px;z-index:2;color:var(--cream);background:rgba(255,255,255,.88);padding:.7rem .35rem;border:1px solid var(--line);border-radius:999px;font-size:.68rem;font-weight:700;letter-spacing:.28em;text-transform:uppercase;writing-mode:vertical-rl;animation:bob 2.4s ease-in-out infinite}
 @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(8px)}}
 @media(max-width:760px){.scrolldown{display:none}}
 
@@ -99,7 +101,7 @@ section{padding:5.2rem 0}
 .film{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
 .film figure{position:relative;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);overflow:hidden;background:var(--panel)}
 .film video{width:100%;height:340px;object-fit:cover}
-.film figcaption{position:absolute;inset:auto 0 0 0;padding:2.2rem 1.1rem .95rem;background:linear-gradient(transparent,rgba(24,19,8,.92));color:#f7f1df}
+.film figcaption{position:absolute;inset:auto 0 0 0;padding:1.5rem 1.1rem .95rem;background:linear-gradient(180deg,rgba(24,19,8,.80) 0%,rgba(24,19,8,.95) 60%);color:#f7f1df}
 .film figcaption .step{color:#e9c96e;font-family:'Manrope',sans-serif;font-weight:800;font-size:.75rem;letter-spacing:.22em;text-transform:uppercase}
 .film figcaption h3{font-size:1.05rem;margin-top:.25rem}
 .film figcaption p{color:#e3d9c2;font-size:.9rem;line-height:1.5}
@@ -112,7 +114,7 @@ section{padding:5.2rem 0}
 .ba .before-img{filter:grayscale(.65) brightness(.8) sepia(.18)}
 .ba .handle{position:absolute;top:0;bottom:0;left:var(--pos);width:2px;background:var(--gold);transform:translateX(-1px);z-index:3}
 .ba .knob{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,var(--goldlt),var(--gold2));color:#241a02;display:flex;align-items:center;justify-content:center;font-family:'Manrope',sans-serif;font-weight:800;font-size:1rem;box-shadow:0 6px 24px rgba(74,56,10,.35)}
-.ba .tag{position:absolute;top:14px;z-index:2;font-family:'Manrope',sans-serif;font-weight:800;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;background:rgba(255,255,255,.88);color:var(--cream);padding:.4rem .7rem;border:1px solid var(--line);border-radius:999px}
+.ba .tag{position:absolute;top:14px;z-index:2;font-family:'Manrope',sans-serif;font-weight:800;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;background:rgba(255,255,255,.96);color:var(--cream);padding:.4rem .7rem;border:1px solid var(--line);border-radius:999px}
 .ba .tag.b{left:14px}.ba .tag.a{right:14px;color:var(--gold)}
 .ba-note{color:var(--cream2);font-size:.88rem;margin-top:.7rem}
 
@@ -193,10 +195,16 @@ footer p{color:var(--cream2);font-size:.95rem;line-height:1.6}
 
 /* sticky action bar */
 .actionbar{position:fixed;left:0;right:0;bottom:0;z-index:70;display:grid;grid-template-columns:1fr 1fr 1fr;background:rgba(255,255,255,.97);backdrop-filter:blur(10px);border-top:2px solid var(--gold);box-shadow:0 -6px 24px rgba(74,56,10,.10)}
-.actionbar a{display:flex;align-items:center;justify-content:center;gap:.5rem;padding:1rem .4rem;font-family:'Manrope',sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:.08em;font-size:.92rem;text-decoration:none;color:var(--cream)}
+.actionbar a{display:flex;align-items:center;justify-content:center;gap:.5rem;padding:1rem .4rem;font-family:'Manrope',sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:.08em;font-size:.92rem;text-decoration:none;color:var(--cream);white-space:nowrap}
 .actionbar a.call{color:var(--gold)}
 .actionbar a.quote{background:linear-gradient(135deg,var(--goldlt),var(--gold2));color:#241a02}
 .actionbar svg{width:19px;height:19px;fill:currentColor;flex:none}
+.actionbar .num{white-space:nowrap}
+@media(max-width:640px){
+  .actionbar a{flex-direction:column;gap:.16rem;padding:.55rem .1rem .6rem;font-size:.68rem;letter-spacing:.03em;line-height:1.15;text-align:center}
+  .actionbar svg{width:17px;height:17px}
+  .actionbar a.call .num{font-size:.78rem;letter-spacing:.01em}
+}
 
 /* lightbox */
 #lb{position:fixed;inset:0;background:rgba(22,19,12,.94);z-index:90;display:none;align-items:center;justify-content:center;padding:4%}
@@ -726,7 +734,7 @@ footer p{color:var(--cream2);font-size:.95rem;line-height:1.6}
 
 <!-- sticky action bar -->
 <nav class="actionbar">
-  <a class="call" href="tel:+17085402239"><svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg><span data-en="Call" data-es="Llamar">Call</span>&nbsp;(708) 540-2239</a>
+  <a class="call" href="tel:+17085402239"><svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg><span data-en="Call" data-es="Llamar">Call</span> <span class="num">(708) 540-2239</span></a>
   <a href="https://wa.me/17736682808?text=Hi%20HJ%20Media%2C%20I%20want%20a%20free%20cleaning%20quote." target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.3.6-.6.8-.4 1.1.7 1.2 1.5 2 2.7 2.7.3.2.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>WhatsApp</a>
   <a class="quote" href="#quote"><svg viewBox="0 0 24 24"><path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zm-9 14-4-4 1.4-1.4L10 14.2l6.6-6.6L18 9l-8 8z"/></svg><span data-en="Free quote" data-es="Cotización gratis">Free quote</span></a>
 </nav>
