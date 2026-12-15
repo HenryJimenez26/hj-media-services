@@ -51,6 +51,7 @@ header{position:fixed;inset:0 0 auto 0;z-index:60;background:rgba(255,255,255,.9
 @media(max-width:760px){.hnav a.nl{display:none}}
 .hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;background:#171208}
 .hero .art{position:absolute;inset:0;width:100%;height:100%}
+.hero img.art{object-fit:cover}
 .hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,15,8,.34) 0%,rgba(18,15,8,.18) 28%,rgba(18,15,8,.58) 52%,rgba(18,15,8,.82) 74%,rgba(18,15,8,.92) 100%)}
 .hero .inner{position:relative;z-index:2;width:min(1060px,94%);margin:7.5rem auto 3rem;padding:0}
 .hero .eyebrow{letter-spacing:.18em;font-size:.78rem;line-height:1.65;font-weight:800;color:#f0c75e;text-shadow:0 1px 10px rgba(0,0,0,.55)}
@@ -173,11 +174,7 @@ footer p{color:var(--cream2);font-size:.95rem;line-height:1.6}
 <div class="lang"><button id="btnEN" class="on" onclick="setLang('en')">EN</button><button id="btnES" onclick="setLang('es')">ES</button></div>
 </nav></div></header>
 <div class="hero">
-<div class="art"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g stroke="#dcbc55" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.92">
-<path d="M84 210 L196 98 M196 98 l-14 -26 44 -10 6 28 -28 12 M182 124 l-26 -26"/>
-<path d="M262 196 a38 38 0 1 1 38 -38 l-24 24 10 18 -18 4 -4 -16 -22 -6z"/>
-<path d="M56 262 h180 M56 262 v-16 M236 262 v-16"/><circle cx="146" cy="254" r="4" fill="#dcbc55" stroke="none"/>
-<path d="M286 84 h58 M315 62 v44" stroke-width="6"/></g></svg></div><div class="shade"></div>
+<img class="art" src="img/handyman.jpg" alt="Handyman team mounting a shelf in a living room"><div class="shade"></div>
 <div class="wrap inner">
 <p class="eyebrow rv" data-en="Nationwide · Steady, Year-Round Demand" data-es="Todo Estados Unidos · Demanda constante todo el año">Nationwide · Steady, Year-Round Demand</p>
 <h1 class="rv"><span data-en="The list never ends." data-es="La lista nunca termina.">The list never ends.</span><span class="script" data-en="one visit knocks it out." data-es="una visita la resuelve.">one visit knocks it out.</span></h1>

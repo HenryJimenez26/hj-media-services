@@ -51,6 +51,7 @@ header{position:fixed;inset:0 0 auto 0;z-index:60;background:rgba(255,255,255,.9
 @media(max-width:760px){.hnav a.nl{display:none}}
 .hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;background:#171208}
 .hero .art{position:absolute;inset:0;width:100%;height:100%}
+.hero img.art{object-fit:cover}
 .hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,15,8,.34) 0%,rgba(18,15,8,.18) 28%,rgba(18,15,8,.58) 52%,rgba(18,15,8,.82) 74%,rgba(18,15,8,.92) 100%)}
 .hero .inner{position:relative;z-index:2;width:min(1060px,94%);margin:7.5rem auto 3rem;padding:0}
 .hero .eyebrow{letter-spacing:.18em;font-size:.78rem;line-height:1.65;font-weight:800;color:#f0c75e;text-shadow:0 1px 10px rgba(0,0,0,.55)}
@@ -173,11 +174,7 @@ footer p{color:var(--cream2);font-size:.95rem;line-height:1.6}
 <div class="lang"><button id="btnEN" onclick="setLang('en')">EN</button><button id="btnES" class="on" onclick="setLang('es')">ES</button></div>
 </nav></div></header>
 <div class="hero">
-<div class="art"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g stroke="#dcbc55" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.92">
-<path d="M52 176 L200 84 L348 176"/><path d="M84 164 v76 h232 v-76"/><path d="M176 240 v-52 h48 v52"/>
-<path d="M52 176 q37 26 74 8 q37 26 74 8 q37 26 74 8 q37 26 74 -8" stroke-width="3"/>
-<path d="M200 40 l6 14 15 2 -11 10 3 15 -13 -8 -13 8 3 -15 -11 -10 15 -2z" fill="#dcbc55" stroke="none"/></g>
-<g fill="#f0c75e"><circle cx="89" cy="188" r="6"/><circle cx="163" cy="190" r="6"/><circle cx="237" cy="190" r="6"/><circle cx="311" cy="188" r="6"/><circle cx="126" cy="196" r="5"/><circle cx="200" cy="197" r="5"/><circle cx="274" cy="196" r="5"/></g></svg></div><div class="shade"></div>
+<img class="art" src="img/christmas-lights.jpg" alt="Instalador colocando luces navideñas en el techo al anochecer"><div class="shade"></div>
 <div class="wrap inner">
 <p class="eyebrow rv" data-en="Nationwide · Peak Season — Nearly All December Requests Land by Mid-Month" data-es="Todo Estados Unidos · Temporada alta: casi todo diciembre se reserva antes del 15">Todo Estados Unidos · Temporada alta: casi todo diciembre se reserva antes del 15</p>
 <h1 class="rv"><span data-en="The best-looking house on the block." data-es="La casa más bonita de la cuadra.">La casa más bonita de la cuadra.</span><span class="script" data-en="without you touching a ladder." data-es="sin que toques una escalera.">sin que toques una escalera.</span></h1>

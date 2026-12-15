@@ -51,6 +51,7 @@ header{position:fixed;inset:0 0 auto 0;z-index:60;background:rgba(255,255,255,.9
 @media(max-width:760px){.hnav a.nl{display:none}}
 .hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;background:#171208}
 .hero .art{position:absolute;inset:0;width:100%;height:100%}
+.hero img.art{object-fit:cover}
 .hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,15,8,.34) 0%,rgba(18,15,8,.18) 28%,rgba(18,15,8,.58) 52%,rgba(18,15,8,.82) 74%,rgba(18,15,8,.92) 100%)}
 .hero .inner{position:relative;z-index:2;width:min(1060px,94%);margin:7.5rem auto 3rem;padding:0}
 .hero .eyebrow{letter-spacing:.18em;font-size:.78rem;line-height:1.65;font-weight:800;color:#f0c75e;text-shadow:0 1px 10px rgba(0,0,0,.55)}
@@ -173,11 +174,7 @@ footer p{color:var(--cream2);font-size:.95rem;line-height:1.6}
 <div class="lang"><button id="btnEN" onclick="setLang('en')">EN</button><button id="btnES" class="on" onclick="setLang('es')">ES</button></div>
 </nav></div></header>
 <div class="hero">
-<div class="art"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g stroke="#dcbc55" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.92">
-<path d="M52 190 L150 108 L248 190"/><path d="M76 178 v62 h148 v-62"/><path d="M132 240 v-44 h36 v44"/>
-<path d="M40 262 h320 M60 262 l36 -22 h208 l36 22"/>
-<g stroke-width="4"><path d="M312 52 v56 M284 66 l56 28 M340 66 l-56 28 M312 38 v14 M312 108 v14 M276 60 l10 8 M348 60 l-10 8"/></g>
-<circle cx="88" cy="66" r="5" fill="#dcbc55" stroke="none"/><circle cx="196" cy="44" r="5" fill="#dcbc55" stroke="none"/><circle cx="352" cy="150" r="5" fill="#dcbc55" stroke="none"/></g></svg></div><div class="shade"></div>
+<img class="art" src="img/snow-removal.jpg" alt="Equipo de remoción de nieve limpiando una entrada al amanecer"><div class="shade"></div>
 <div class="wrap inner">
 <p class="eyebrow rv" data-en="Nationwide · Season Is Live Now" data-es="Todo Estados Unidos · La temporada está activa ahora">Todo Estados Unidos · La temporada está activa ahora</p>
 <h1 class="rv"><span data-en="Snowed in? We are already routing." data-es="¿Nevado? Ya estamos en ruta.">¿Nevado? Ya estamos en ruta.</span><span class="script" data-en="cleared before you wake up." data-es="despejado antes de que despiertes.">despejado antes de que despiertes.</span></h1>

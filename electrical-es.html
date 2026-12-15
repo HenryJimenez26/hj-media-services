@@ -51,6 +51,7 @@ header{position:fixed;inset:0 0 auto 0;z-index:60;background:rgba(255,255,255,.9
 @media(max-width:760px){.hnav a.nl{display:none}}
 .hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;background:#171208}
 .hero .art{position:absolute;inset:0;width:100%;height:100%}
+.hero img.art{object-fit:cover}
 .hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,15,8,.34) 0%,rgba(18,15,8,.18) 28%,rgba(18,15,8,.58) 52%,rgba(18,15,8,.82) 74%,rgba(18,15,8,.92) 100%)}
 .hero .inner{position:relative;z-index:2;width:min(1060px,94%);margin:7.5rem auto 3rem;padding:0}
 .hero .eyebrow{letter-spacing:.18em;font-size:.78rem;line-height:1.65;font-weight:800;color:#f0c75e;text-shadow:0 1px 10px rgba(0,0,0,.55)}
@@ -173,10 +174,7 @@ footer p{color:var(--cream2);font-size:.95rem;line-height:1.6}
 <div class="lang"><button id="btnEN" onclick="setLang('en')">EN</button><button id="btnES" class="on" onclick="setLang('es')">ES</button></div>
 </nav></div></header>
 <div class="hero">
-<div class="art"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g stroke="#dcbc55" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.92">
-<path d="M196 30 L118 168 h52 L148 272 L248 128 h-56 z" fill="#dcbc55" fill-opacity="0.28"/>
-<circle cx="316" cy="92" r="30"/><path d="M316 52 v-18 M316 150 v-18 M276 92 h-18 M374 92 h-18 M288 64 l-13 -13 M344 64 l13 -13"/>
-<rect x="52" y="180" width="72" height="92" rx="8"/><path d="M70 204 h16 M70 226 h16 M96 204 v44" stroke-width="4"/></g></svg></div><div class="shade"></div>
+<img class="art" src="img/electrical.jpg" alt="Electricistas instalando una lámpara moderna"><div class="shade"></div>
 <div class="wrap inner">
 <p class="eyebrow rv" data-en="Nationwide · Licensed Electricians Only" data-es="Todo Estados Unidos · Solo electricistas con licencia">Todo Estados Unidos · Solo electricistas con licencia</p>
 <h1 class="rv"><span data-en="Power problems, solved safely." data-es="Problemas de luz, resueltos con seguridad.">Problemas de luz, resueltos con seguridad.</span><span class="script" data-en="licensed electricians only." data-es="solo electricistas con licencia.">solo electricistas con licencia.</span></h1>
