@@ -647,5 +647,27 @@ document.getElementById('jobForm').addEventListener('submit', function(e){
   setLang(l === 'es' ? 'es' : 'en');
 })();
 </script>
+
+<!-- GA4 key-event tracking: call_click / whatsapp_click / form_submit (added 2026-12-16) -->
+<script>
+(function(){
+  function send(name, params){ if(typeof gtag === 'function'){ gtag('event', name, params || {}); } }
+  document.addEventListener('click', function(e){
+    var a = (e.target && e.target.closest) ? e.target.closest('a') : null;
+    if(!a) return;
+    var href = a.getAttribute('href') || '';
+    var label = (a.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 60);
+    if(href.indexOf('tel:+17085402239') === 0){
+      send('call_click', {link_text: label, page_path: location.pathname});
+    } else if(href.indexOf('https://wa.me/') === 0){
+      send('whatsapp_click', {link_text: label, link_type: href.indexOf('wa.me/?') === 8 ? 'share' : 'contact', page_path: location.pathname});
+    }
+  }, true);
+  document.addEventListener('submit', function(e){
+    var f = e.target;
+    send('form_submit', {form_id: (f && f.id) || 'form', page_path: location.pathname});
+  }, true);
+})();
+</script>
 </body>
 </html>

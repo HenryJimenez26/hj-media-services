@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Cleaning Services in Chicago & Suburbs — Residential, Deep, Commercial | HJ Media & Services</title>
 <meta name="description" content="Professional cleaning in Chicago & suburbs: standard, deep, kitchen & bathroom detail, commercial and move-in/move-out. Watch how we clean, room by room. Free written quote — call (708) 540-2239.">
+<link rel="alternate" hreflang="en" href="https://hjmediaservices.com/cleaning.html">
+<link rel="alternate" hreflang="es" href="https://hjmediaservices.com/cleaning-es.html">
+<link rel="alternate" hreflang="x-default" href="https://hjmediaservices.com/cleaning.html">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-Z67V21QEL1"></script>
 <script>
@@ -827,6 +830,28 @@ document.getElementById('jobForm').addEventListener('submit', function(e){
   var l = 'en';
   try{ l = localStorage.getItem('hj-lang') || 'en'; }catch(e){}
   setLang(l === 'es' ? 'es' : 'en');
+})();
+</script>
+
+<!-- GA4 key-event tracking: call_click / whatsapp_click / form_submit (added 2026-12-16) -->
+<script>
+(function(){
+  function send(name, params){ if(typeof gtag === 'function'){ gtag('event', name, params || {}); } }
+  document.addEventListener('click', function(e){
+    var a = (e.target && e.target.closest) ? e.target.closest('a') : null;
+    if(!a) return;
+    var href = a.getAttribute('href') || '';
+    var label = (a.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 60);
+    if(href.indexOf('tel:+17085402239') === 0){
+      send('call_click', {link_text: label, page_path: location.pathname});
+    } else if(href.indexOf('https://wa.me/') === 0){
+      send('whatsapp_click', {link_text: label, link_type: href.indexOf('wa.me/?') === 8 ? 'share' : 'contact', page_path: location.pathname});
+    }
+  }, true);
+  document.addEventListener('submit', function(e){
+    var f = e.target;
+    send('form_submit', {form_id: (f && f.id) || 'form', page_path: location.pathname});
+  }, true);
 })();
 </script>
 </body>

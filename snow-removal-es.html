@@ -474,7 +474,7 @@ footer p{color:var(--cream2);font-size:.95rem;line-height:1.6}
 <p style="margin-top:.8rem"><a href="tel:+17085402239" style="display:inline;color:var(--gold);font-family:'Manrope',sans-serif;font-weight:800;font-size:1.1rem">☎ (708) 540-2239</a></p>
 </div><div>
 <h4 data-en="Services" data-es="Servicios">Servicios</h4>
-<a href="cleaning.html" data-en="Cleaning" data-es="Limpieza">Limpieza</a>
+<a href="cleaning-es.html" data-en="Cleaning" data-es="Limpieza">Limpieza</a>
 <a href="plumbing.html" data-en="Plumbing" data-es="Plomería">Plomería</a>
 <a href="hvac.html" data-en="Heating &amp; HVAC" data-es="Calefacción y HVAC">Calefacción y HVAC</a>
 <a href="snow-removal.html" data-en="Snow removal" data-es="Remoción de nieve">Remoción de nieve</a>
@@ -533,6 +533,28 @@ document.getElementById('jobForm').addEventListener('submit',function(e){
   var l='es';
   try{var s=localStorage.getItem('hj-lang'); if(s) l=s;}catch(e){}
   setLang(l==='es'?'es':'en');
+})();
+</script>
+
+<!-- GA4 key-event tracking: call_click / whatsapp_click / form_submit (added 2026-12-16) -->
+<script>
+(function(){
+  function send(name, params){ if(typeof gtag === 'function'){ gtag('event', name, params || {}); } }
+  document.addEventListener('click', function(e){
+    var a = (e.target && e.target.closest) ? e.target.closest('a') : null;
+    if(!a) return;
+    var href = a.getAttribute('href') || '';
+    var label = (a.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 60);
+    if(href.indexOf('tel:+17085402239') === 0){
+      send('call_click', {link_text: label, page_path: location.pathname});
+    } else if(href.indexOf('https://wa.me/') === 0){
+      send('whatsapp_click', {link_text: label, link_type: href.indexOf('wa.me/?') === 8 ? 'share' : 'contact', page_path: location.pathname});
+    }
+  }, true);
+  document.addEventListener('submit', function(e){
+    var f = e.target;
+    send('form_submit', {form_id: (f && f.id) || 'form', page_path: location.pathname});
+  }, true);
 })();
 </script>
 </body></html>
