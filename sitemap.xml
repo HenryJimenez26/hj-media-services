@@ -391,4 +391,40 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://hjmediaservices.com/chimney-sweep-es.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hjmediaservices.com/chimney-sweep.html"/>
   </url>
+  <url>
+    <loc>https://hjmediaservices.com/car-detailing.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hjmediaservices.com/car-detailing.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hjmediaservices.com/car-detailing-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hjmediaservices.com/car-detailing.html"/>
+  </url>
+  <url>
+    <loc>https://hjmediaservices.com/car-detailing-es.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hjmediaservices.com/car-detailing.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hjmediaservices.com/car-detailing-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hjmediaservices.com/car-detailing.html"/>
+  </url>
+  <url>
+    <loc>https://hjmediaservices.com/mobile-barber.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hjmediaservices.com/mobile-barber.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hjmediaservices.com/mobile-barber-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hjmediaservices.com/mobile-barber.html"/>
+  </url>
+  <url>
+    <loc>https://hjmediaservices.com/mobile-barber-es.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hjmediaservices.com/mobile-barber.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hjmediaservices.com/mobile-barber-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hjmediaservices.com/mobile-barber.html"/>
+  </url>
 </urlset>
