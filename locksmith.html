@@ -648,6 +648,157 @@ document.getElementById('jobForm').addEventListener('submit', function(e){
 })();
 </script>
 
+
+
+<!-- FX3D v2 START -->
+<style data-fx3d>
+
+/* ===== HJ Media FX3D v2 — locksmith theme ===== */
+:root{--fxa:#e8c877;--fxa2:#f7ead0}
+.fx-motif{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:1;background:radial-gradient(560px 300px at 82% 6%,#e8c87730,transparent 62%)}
+.fx-motif span{position:absolute;display:block;pointer-events:none;opacity:var(--fxpo,.5)}
+.fxs-circle{border-radius:50%;background:radial-gradient(circle at 35% 32%,#f7ead0,#e8c877)}
+.fxs-ring{border:2px solid #e8c877;border-radius:50%;background:transparent}
+.fxs-ring.dash{border-style:dashed}
+.fxs-square{background:linear-gradient(140deg,#f7ead0,#e8c877);border-radius:3px}
+.fxs-blob{background:#e8c877;border-radius:50%;filter:blur(7px)}
+.fxs-bar{background:linear-gradient(90deg,transparent,#e8c877,transparent);border-radius:99px}
+@keyframes fxRise{from{transform:translate3d(0,10vh,0)}to{transform:translate3d(3vw,-48vh,0)}}
+@keyframes fxFall{from{transform:translate3d(0,-12vh,0) rotate(0deg)}to{transform:translate3d(-2vw,54vh,0) rotate(46deg)}}
+@keyframes fxTumble{from{transform:translate3d(0,-10vh,0) rotate(0deg)}to{transform:translate3d(2vw,54vh,0) rotate(320deg)}}
+@keyframes fxDrift{from{transform:translate3d(-16vw,0,0)}to{transform:translate3d(32vw,-3vh,0)}}
+@keyframes fxTwinkle{0%,100%{opacity:.12;transform:scale(.65)}50%{opacity:var(--fxpo,.9);transform:scale(1.18)}}
+@keyframes fxSpin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+.fx3d{touch-action:pan-y}
+.hero h1{perspective:650px}
+.fx-hl .script{background-image:linear-gradient(90deg,#e8c877,#f7ead0);background-repeat:no-repeat;background-size:0% 3px;background-position:0 97%;animation:fxSweep 1.3s .6s ease forwards}
+@keyframes fxSweep{to{background-size:100% 3px}}
+.fxw{display:inline-block;opacity:0;transform:translateY(.38em) rotateX(58deg);transition:opacity .55s ease,transform .55s cubic-bezier(.2,.8,.3,1.18)}
+.fx-words .fxw{opacity:1;transform:none}
+.fx-talk{position:relative;z-index:3;width:min(1060px,94%);margin:26px auto 4px;opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.3,1.1)}
+.fx-talk.fx-in{opacity:1;transform:none}
+.fx-talk-in{position:relative;display:flex;gap:14px;align-items:flex-start;background:linear-gradient(150deg,#211a10,#14100a);border:1px solid #e8c87766;border-radius:18px;padding:18px 20px;box-shadow:0 24px 48px rgba(0,0,0,.5),inset 0 1px 0 rgba(242,233,216,.08)}
+.fx-ava{flex:0 0 auto;width:46px;height:46px;border-radius:50%;background:linear-gradient(140deg,#f7ead0,#e8c877);color:#171208;font:700 15px Oswald,'Barlow',sans-serif;display:grid;place-items:center;box-shadow:0 10px 20px rgba(0,0,0,.45)}
+.fx-bub{flex:1;min-width:0}
+.fx-q{font-size:clamp(1.1rem,2.6vw,1.38rem);font-weight:700;color:#fff;line-height:1.3;margin:1px 0 5px}
+.fx-trust{color:#b8ab93;font-size:.86rem;line-height:1.45;margin:0 0 13px}
+.fx-acts{display:flex;gap:10px;flex-wrap:wrap}
+.fx-btn{display:inline-block;padding:11px 19px;border-radius:99px;font-weight:700;text-decoration:none;font-size:.97rem;line-height:1}
+.fx-btn.call{background:linear-gradient(140deg,#f7ead0,#e8c877);color:#171208;box-shadow:0 10px 22px rgba(0,0,0,.4)}
+.fx-btn.quote{background:transparent;color:#f2e9d8;border:1.5px solid #e8c877}
+@media(max-width:680px){.fx-talk-in{padding:15px 16px}.fx-ava{width:40px;height:40px;font-size:13px}}
+@media (prefers-reduced-motion: reduce){.fx-motif span,.fx-hl .script{animation:none!important}.fx-talk{opacity:1;transform:none;transition:none}.fxw{opacity:1;transform:none;transition:none}}
+
+</style>
+<script data-fx3d>
+
+(function(){
+var T={"q_en": "Locked out \u2014 or thinking about better security?", "q_es": "\u00bfTe quedaste afuera\u2026 o est\u00e1s pensando en mejor seguridad?", "trust_en": "Real local pros \u00b7 Free written quote \u00b7 You approve the work before anyone gets paid", "trust_es": "Profesionales locales de verdad \u00b7 Cotizaci\u00f3n escrita gratis \u00b7 T\u00fa apruebas el trabajo antes de que se le pague a alguien", "call": "Call (708) 540-2239", "quote_en": "Get my free quote", "quote_es": "Pedir mi cotizaci\u00f3n gratis", "shape": "ring", "move": "twinkle", "psize": [6, 12], "dur": [3, 5.5], "popa": 0.7, "tilt": 6, "ptr": 6, "resp": "0.2s", "ease": "cubic-bezier(.25,.8,.3,1)", "par": 0.15, "ringdash": false};
+var ES=(document.documentElement.lang||'en').toLowerCase().indexOf('es')===0;
+var hero=document.querySelector('.hero');
+/* ---------- conversation strip: talks to THIS page's customer ---------- */
+if(hero&&!document.querySelector('.fx-talk')){
+  var talk=document.createElement('div');talk.className='fx-talk';
+  var q=document.createElement('p');q.className='fx-q';
+  q.setAttribute('data-en',T.q_en);q.setAttribute('data-es',T.q_es);
+  q.textContent=ES?T.q_es:T.q_en;
+  var tr=document.createElement('p');tr.className='fx-trust';
+  tr.setAttribute('data-en',T.trust_en);tr.setAttribute('data-es',T.trust_es);
+  tr.textContent=ES?T.trust_es:T.trust_en;
+  var acts=document.createElement('div');acts.className='fx-acts';
+  var call=document.createElement('a');call.className='fx-btn call';call.href='tel:+17085402239';call.textContent=T.call;
+  var quote=document.createElement('a');quote.className='fx-btn quote';quote.href='#';
+  quote.setAttribute('data-en',T.quote_en);quote.setAttribute('data-es',T.quote_es);
+  quote.textContent=ES?T.quote_es:T.quote_en;
+  quote.addEventListener('click',function(e){e.preventDefault();var f=document.querySelector('form');if(f){f.scrollIntoView({behavior:'smooth',block:'center'});var inp=f.querySelector('input,select,textarea');if(inp){setTimeout(function(){try{inp.focus({preventScroll:true});}catch(_){}},500);}}});
+  acts.appendChild(call);acts.appendChild(quote);
+  var bub=document.createElement('div');bub.className='fx-bub';bub.appendChild(q);bub.appendChild(tr);bub.appendChild(acts);
+  var ava=document.createElement('div');ava.className='fx-ava';ava.textContent='HJ';
+  var tin=document.createElement('div');tin.className='fx-talk-in';tin.appendChild(ava);tin.appendChild(bub);
+  talk.appendChild(tin);
+  hero.parentNode.insertBefore(talk,hero.nextSibling);
+  if('IntersectionObserver' in window){var tio=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){talk.classList.add('fx-in');tio.disconnect();}});},{threshold:.25});tio.observe(talk);}
+  else{talk.classList.add('fx-in');}
+}
+var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(reduced){return;}
+/* ---------- headline treatment: word-by-word 3D reveal + accent sweep ---------- */
+var h1=hero?hero.querySelector('h1'):null;
+if(h1){
+  h1.classList.add('fx-hl');
+  var tgt=null;
+  for(var i=0;i<h1.childNodes.length;i++){var nd=h1.childNodes[i];if(nd.nodeType===1&&!nd.classList.contains('script')){tgt=nd;break;}}
+  if(!tgt&&h1.children.length===0){tgt=h1;}
+  if(tgt&&tgt.children.length===0){
+    var words=tgt.textContent.split(/\s+/).filter(Boolean);
+    tgt.textContent='';
+    words.forEach(function(w,wi){var s=document.createElement('span');s.className='fxw';s.style.transitionDelay=(wi*70)+'ms';s.textContent=w;tgt.appendChild(s);tgt.appendChild(document.createTextNode(' '));});
+    setTimeout(function(){h1.classList.add('fx-words');},80);
+  } else { h1.classList.add('fx-words'); }
+}
+/* ---------- trade motif particles in the hero ---------- */
+if(hero){
+  var mot=document.createElement('div');mot.className='fx-motif';mot.setAttribute('aria-hidden','true');
+  var anim={rise:'fxRise',fall:'fxFall',drift:'fxDrift',twinkle:'fxTwinkle',tumble:'fxTumble',spin:'fxSpin'}[T.move];
+  for(var p=0;p<9;p++){
+    var sp=document.createElement('span');sp.className='fxs-'+T.shape+(T.ringdash?' dash':'');
+    var size=T.psize[0]+((p*7)%(Math.max(1,T.psize[1]-T.psize[0])));
+    var dur=T.dur[0]+(((p*31)%100)/100)*(T.dur[1]-T.dur[0]);
+    sp.style.setProperty('--fxpo',T.popa);
+    if(T.shape==='bar'){sp.style.width=(size*2.4)+'px';sp.style.height='4px';}
+    else{sp.style.width=size+'px';sp.style.height=size+'px';}
+    if(T.move==='rise'){sp.style.left=((p*41+11)%97)+'%';sp.style.top=(60+((p*17)%36))+'%';}
+    else if(T.move==='fall'||T.move==='tumble'){sp.style.left=((p*37+7)%97)+'%';sp.style.top=(-4+((p*13)%38))+'%';}
+    else if(T.move==='drift'){sp.style.left=(-6+((p*11)%52))+'%';sp.style.top=(8+((p*19)%72))+'%';}
+    else{sp.style.left=((p*29+6)%95)+'%';sp.style.top=(6+((p*23)%78))+'%';}
+    sp.style.animation=anim+' '+dur.toFixed(1)+'s linear '+(-(dur*((p*13)%10)/10)).toFixed(1)+'s infinite';
+    if(p%3===2){sp.style.animationDirection='alternate';}
+    mot.appendChild(sp);
+  }
+  hero.appendChild(mot);
+}
+/* ---------- 3D: hero parallax + scroll/pointer card tilt ---------- */
+var bg=hero?hero.querySelector('#heroBg,.hero-bg,video,img.art'):null;
+var inner=hero?hero.querySelector('.inner,.wrap'):null;
+var targets=[];
+document.querySelectorAll('.tile,.pcard,.step,.step-card,.gcard,.showcase,.banner').forEach(function(el){
+  var animated=false;try{animated=window.getComputedStyle(el).animationName!=='none';}catch(_){}
+  el._fx={px:0,py:0,on:false,mode:animated?'rotate':'transform'};
+  el.classList.add('fx3d');
+  el.style.transition='opacity .6s ease, transform '+T.resp+' '+T.ease+', rotate '+T.resp+' '+T.ease;
+  el.addEventListener('pointermove',function(e){var r=el.getBoundingClientRect();if(r.width>0){el._fx.px=((e.clientX-r.left)/r.width-.5)*2;el._fx.py=((e.clientY-r.top)/r.height-.5)*2;req();}});
+  function resetP(){el._fx.px=0;el._fx.py=0;req();}
+  el.addEventListener('pointerleave',resetP);
+  el.addEventListener('pointercancel',resetP);
+  targets.push(el);
+});
+var ticking=false;
+function req(){if(!ticking){ticking=true;requestAnimationFrame(update);}}
+function update(){
+  ticking=false;
+  var y=window.scrollY||0,vh=window.innerHeight||800;
+  if(hero&&bg){var hh=hero.offsetHeight||vh;if(y<hh*1.3){bg.style.transform='translate3d(0,'+(y*T.par).toFixed(1)+'px,0) scale(1.14)';if(inner){inner.style.translate='0 '+(-y*0.05).toFixed(1)+'px';}}}
+  for(var k=0;k<targets.length;k++){
+    var el=targets[k],st=el._fx,r=el.getBoundingClientRect();
+    if(r.bottom<-vh*0.35||r.top>vh*1.35){if(st.on){el.style.transform='';el.style.rotate='';st.on=false;}continue;}
+    var rel=(r.top+r.height/2-vh/2)/(vh/2);rel=Math.max(-1,Math.min(1,rel));
+    var rx=rel*T.tilt+(-st.py*T.ptr),ry=st.px*T.ptr;
+    if(st.mode==='rotate'){
+      var ang=Math.sqrt(rx*rx+ry*ry);
+      el.style.rotate=ang<0.05?'none':((ry/ang).toFixed(3)+' '+(rx/ang).toFixed(3)+' 0 '+ang.toFixed(2)+'deg');
+    }else{
+      el.style.transform='perspective(900px) rotateX('+rx.toFixed(2)+'deg) rotateY('+ry.toFixed(2)+'deg)';
+    }
+    st.on=true;
+  }
+}
+window.addEventListener('scroll',req,{passive:true});
+window.addEventListener('resize',req);
+update();
+})();
+
+</script>
+<!-- FX3D v2 END -->
 <!-- GA4 key-event tracking: call_click / whatsapp_click / form_submit (added 2026-12-16) -->
 <script>
 (function(){
