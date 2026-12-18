@@ -445,4 +445,16 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://hjmediaservices.com/pressure-washing-es.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hjmediaservices.com/pressure-washing.html"/>
   </url>
+  <url>
+    <loc>https://hjmediaservices.com/landscaping.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hjmediaservices.com/landscaping.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hjmediaservices.com/landscaping-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hjmediaservices.com/landscaping.html"/>
+  </url>
+  <url>
+    <loc>https://hjmediaservices.com/landscaping-es.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hjmediaservices.com/landscaping.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hjmediaservices.com/landscaping-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hjmediaservices.com/landscaping.html"/>
+  </url>
 </urlset>
