@@ -1,0 +1,8 @@
+# Tile Installation & Backsplash — Build Note, Dec 28, 2026 (daily service discovery, service #37)
+- Pick: Tile Installation & Backsplash, first honorable mention from the Dec 15 demand scan — the top-12 queue finished Dec 27 (Pool #36), so the scan pool moves to honorable mentions; tile had the strongest data of them (Thumbtack avg $1,524, expanding beyond bathrooms).
+- Demand evidence: Thumbtack 2026 average job $799–$2,657; Angi 2026 average tile job $2,000; Jan–Mar post-holiday refresh peak starts days after build.
+- Pricing verified Dec 28, 2026: Angi backsplash $480–$1,500 (avg $1,000), installed $5–$45/sq ft; HomeGuide installed $10–$50/sq ft; Chicagoland labor floors $8–$15/sq ft, backsplash jobs $400–$1,200. Anchors: backsplash from $599, floors from $12/sq ft installed, bathroom & shower from $1,499.
+- Pages: tile-installation.html + tile-installation-es.html in hj-site-work/, mirrored to multi-service/pages/, terracotta identity, 2 generated photorealistic photos (img/tile-installation.jpg, img/tile-installation-2.jpg), Service+FAQ JSON-LD validated, GA4, only (708) 540-2239 visible.
+- Wired: sitemap.xml (EN+ES hreflang, both copies), llms.txt (both copies), ai-info.html (both copies), catalog #37.
+- Partners: 6 prospects filed (prospects-tile-installation-2026-12-28.md); 4 emailed Dec 28 from henry@hjmediaservices.com (TileMasters, EDM Construction Solutions, Bella Terra Tile Contractor, Bourbon Tile & Marble), 2 queued (Amici Terrazzo, Concepts Flooring).
+- Publish: PENDING — GitHub web-upload queue with #26–#36; files ready. No browser publish attempted in this run.

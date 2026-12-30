@@ -1,0 +1,2 @@
+# Air Duct Cleaning — Build Note, Dec 20, 2026
+Service #27 in catalog. Demand-scan rank #5. Pages: air-duct-cleaning.html + air-duct-cleaning-es.html in hj-site-work/, mirrored to multi-service/pages/. Images: img/air-duct-cleaning.jpg + img/air-duct-cleaning-2.jpg (generated Dec 20, photorealistic). Wired: sitemap.xml (EN+ES hreflang), llms.txt, ai-info.html, catalog. Prospects: 6 filed, 4 emailed Dec 20, 2 queued (no public email). Publish: files ready, GitHub web-upload pending (not attempted this run — report as files ready, publish pending).

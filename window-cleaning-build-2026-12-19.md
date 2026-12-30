@@ -1,0 +1,2 @@
+# Window Cleaning — Build Note, Dec 19, 2026
+Service #26 in catalog. Demand-scan rank #4. Pages: window-cleaning.html + window-cleaning-es.html in hj-site-work/, mirrored to multi-service/pages/. Images: img/window-cleaning.jpg + img/window-cleaning-2.jpg (generated Dec 19, photorealistic). Wired: sitemap.xml (EN+ES hreflang), llms.txt, ai-info.html, catalog. Prospects: 6 filed, 4 emailed Dec 19, 2 queued. Publish: files ready, GitHub web-upload pending (not attempted this run — report as files ready, publish pending).
