@@ -800,6 +800,24 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hjmediaservices.com/social-media-management.html"/>
   </url>
   <url>
+    <loc>https://hjmediaservices.com/home-organization.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hjmediaservices.com/home-organization.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hjmediaservices.com/home-organization-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hjmediaservices.com/home-organization.html"/>
+  </url>
+  <url>
+    <loc>https://hjmediaservices.com/home-organization-es.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hjmediaservices.com/home-organization.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://hjmediaservices.com/home-organization-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hjmediaservices.com/home-organization.html"/>
+  </url>
+  <url>
     <loc>https://hjmediaservices.com/privacy.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
