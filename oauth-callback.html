@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HJ Media — Código de autorización / Authorization code</title>
+<style>body{font-family:system-ui,Arial,sans-serif;background:#0a1f44;color:#fff;margin:0;padding:24px;text-align:center}
+.card{background:#12295c;border:1px solid #d4af37;border-radius:16px;padding:24px;max-width:520px;margin:24px auto}
+code{display:block;background:#fff;color:#0a1f44;font-size:15px;word-break:break-all;padding:16px;border-radius:10px;margin:16px 0}
+button{background:#d4af37;color:#0a1f44;border:0;padding:12px 22px;border-radius:10px;font-size:16px;font-weight:700}
+p{line-height:1.5}</style></head>
+<body>
+<div class="card">
+<h2>Código de autorización<br>Authorization code</h2>
+<p>Copia este código y envíaselo a Llave por el chat.<br>Copy this code and send it to Llave in the chat.</p>
+<code id="code">…</code>
+<button onclick="copiar()">Copiar / Copy</button>
+<p id="ok"></p>
+</div>
+<script>
+var c=new URLSearchParams(location.search).get('code')||'(sin código / no code)';
+document.getElementById('code').textContent=c;
+function copiar(){navigator.clipboard.writeText(c).then(function(){document.getElementById('ok').textContent='✅ Copiado / Copied';});}
+</script>
+</body></html>
