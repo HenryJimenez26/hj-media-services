@@ -1,0 +1,73 @@
+{
+ "scrollY": 2194,
+ "cards": [
+  {
+   "cls": "tile",
+   "transform": "none",
+   "rotate": "none",
+   "translate": "none"
+  },
+  {
+   "cls": "tile",
+   "transform": "none",
+   "rotate": "none",
+   "translate": "none"
+  },
+  {
+   "cls": "tile",
+   "transform": "none",
+   "rotate": "none",
+   "translate": "none"
+  },
+  {
+   "cls": "tile",
+   "transform": "none",
+   "rotate": "none",
+   "translate": "none"
+  },
+  {
+   "cls": "step",
+   "transform": "none",
+   "rotate": "none",
+   "translate": "none"
+  },
+  {
+   "cls": "step",
+   "transform": "none",
+   "rotate": "none",
+   "translate": "none"
+  },
+  {
+   "cls": "step",
+   "transform": "none",
+   "rotate": "none",
+   "translate": "none"
+  },
+  {
+   "cls": "pcard",
+   "transform": "matrix(1, 0, 0, 1, 0, 26)",
+   "rotate": "none",
+   "translate": "none"
+  },
+  {
+   "cls": "pcard",
+   "transform": "matrix(1, 0, 0, 1, 0, 26)",
+   "rotate": "none",
+   "translate": "none"
+  },
+  {
+   "cls": "pcard",
+   "transform": "matrix(1, 0, 0, 1, 0, 26)",
+   "rotate": "none",
+   "translate": "none"
+  }
+ ],
+ "heroBg": {
+  "transform": "matrix(1.06, 0, 0, 1.06, 0, 0)",
+  "translate": "none"
+ },
+ "heroInner": {
+  "transform": "none",
+  "translate": "none"
+ }
+}
